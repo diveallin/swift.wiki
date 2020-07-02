@@ -1,9 +1,9 @@
-# nil 연산자 
+#1 nil 연산자 
   a ?? b 
   옵셔널 a를 벗겨서(unwraps) 만약 a가 nil 인 경우 b를 반환
   a != nil ? a! : b
 
-# 범위 연산자
+#2 범위 연산자
 <pre><code>
 // 1 <= index <= 5
 for index in 1...5 {  
@@ -33,5 +33,5 @@ for name in names[..<2] {
 let range = ...5
 </code></pre>
 
-# ===,  !==
+#3 ===,  !==
   객체가 같은 instance를 참조하는 지 확인
