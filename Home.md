@@ -1,2 +1,1 @@
-[연산자](https://github.com/diveallin/swift/wiki/01.-연산자)
-
+사이드 페이지 참조
